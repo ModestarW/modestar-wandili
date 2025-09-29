@@ -40,5 +40,5 @@ Clone the repo:
 
 ```bash
 git clone https://github.com/your-username/modestar-wandili.git
-cd modestar-wandili-frontend
+cd modestar-wandili
 ```
